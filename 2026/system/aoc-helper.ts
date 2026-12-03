@@ -9,12 +9,12 @@ export function getDay(day: number) {
     }
 }
 
-export function readInput(day: number) {
+export function readInput(day: number):string {
     const input = fs.readFileSync(`./${getDay(day)}/input.txt`, "utf8");
     return input;
 }
 
-export function readInputLines(day: number) {
+export function readInputLines(day: number): string[] {
     const input = readInput(day);
     return input.split("\r\n");
 }
