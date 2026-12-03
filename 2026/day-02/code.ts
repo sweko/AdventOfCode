@@ -44,7 +44,7 @@ const partTwo = (input: string[], debug: boolean) => {
     }
 
     const rewritten: string[] = [];
-    const colors = ['r', 'o', 'y', 'g', 'b', 'v'];
+    const colors = ['r', 'v', 'b', 'g', 'y', 'o'];
     for (const color of colors) {
         if (frequencyMap[color]) {
             rewritten.push(...color.repeat(frequencyMap[color]).split(""));
