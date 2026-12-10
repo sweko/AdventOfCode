@@ -141,8 +141,11 @@ const partTwo = (input: Rule[], debug: boolean) => {
         console.log("-------Debug-----");
     }
 
+
+
     input.sort((f, s) => f.name.localeCompare(s.name));
     return "";
+
     //console.log(input);
 
     // const rules:Record<string, Rule> = {};
